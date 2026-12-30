@@ -1,0 +1,46 @@
+# The area to build. Everything derives from this file.
+#
+# A centre point becomes the origin of a local east/north/up frame (metres), and
+# a list of concentric square "rings" (finest first) sets resolution and reach.
+# The example below is a mountain-and-lake region (Nahuel Huapi, Argentina) that
+# happens to make a nice terrain; swap in your own coordinates.
+
+name = "example-terrain"
+
+[center]            # origin of the local frame, and centre of every ring
+lat = -41.05
+lon = -71.535
+
+# Finest ring first. half_m = half the side length (metres), step_m = mesh vertex
+# spacing. Outer rings give low-res context out to the horizon. Each ring leaves
+# a hole for the finer one inside it. tex_px = colour/landcover texture size.
+# Scale these up for a real build; bigger far rings cost a lot of RAM to import.
+
+[[ring]]
+name   = "near"
+half_m = 3000
+step_m = 5
+parts  = 1
+detail = true       # add sub-DEM fractal detail to the closest ring
+tex_px = 4096
+
+[[ring]]
+name   = "mid"
+half_m = 12000
+step_m = 30
+parts  = 2
+tex_px = 2048
+
+[[ring]]
+name   = "far"
+half_m = 40000
+step_m = 120
+parts  = 2
+tex_px = 2048
+
+[imagery]
+date = "2026-01-09"   # Sentinel-2 L2A, a clear day over the area
+
+[heightmap]
+ring = "near"         # which ring to also export as a 16-bit heightmap
+size = 2017           # output side in pixels (Unreal likes 63*n+1); 0 = native

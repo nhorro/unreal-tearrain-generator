@@ -1,0 +1,8 @@
+# Downloaded sources and generated output are large and reproducible.
+data/
+out/
+
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

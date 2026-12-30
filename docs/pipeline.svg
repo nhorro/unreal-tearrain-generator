@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" font-family="-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+  <rect x="0" y="0" width="900" height="200" rx="10" fill="#f6f8fa"/>
+  <style>
+    .box{fill:#fff;stroke:#c4cdd6;stroke-width:1.5;rx:8}
+    .t{fill:#1f2d3d;font-weight:600;font-size:14px}
+    .s{fill:#64748b;font-size:11px}
+    .sub{fill:#64748b;font-size:11px}
+    .arrow{stroke:#94a3b8;stroke-width:2;fill:none;marker-end:url(#a)}
+    .accent{fill:#0f766e}
+  </style>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#94a3b8"/>
+    </marker>
+  </defs>
+
+  <!-- area.toml -->
+  <rect class="box" x="16" y="70" width="140" height="60" rx="8"/>
+  <text class="t" x="86" y="95" text-anchor="middle">area.toml</text>
+  <text class="sub" x="86" y="114" text-anchor="middle">centre + rings</text>
+
+  <path class="arrow" d="M160 100 L196 100"/>
+
+  <!-- fetch -->
+  <rect class="box" x="200" y="60" width="160" height="80" rx="8"/>
+  <text class="t" x="280" y="88" text-anchor="middle">fetch</text>
+  <text class="sub" x="280" y="107" text-anchor="middle">Copernicus DEM</text>
+  <text class="sub" x="280" y="123" text-anchor="middle">Sentinel-2 · WorldCover</text>
+
+  <path class="arrow" d="M364 100 L400 100"/>
+
+  <!-- terrainkit -->
+  <rect class="box" x="404" y="60" width="160" height="80" rx="8"/>
+  <text class="t accent" x="484" y="88" text-anchor="middle">terrainkit</text>
+  <text class="sub" x="484" y="107" text-anchor="middle">mesh · heightmap</text>
+  <text class="sub" x="484" y="123" text-anchor="middle">texture</text>
+
+  <path class="arrow" d="M568 100 L604 100"/>
+
+  <!-- out -->
+  <rect class="box" x="608" y="52" width="150" height="96" rx="8"/>
+  <text class="t" x="683" y="76" text-anchor="middle">out/</text>
+  <text class="sub" x="683" y="95" text-anchor="middle">heightmap.png</text>
+  <text class="sub" x="683" y="111" text-anchor="middle">terrain_*.glb</text>
+  <text class="sub" x="683" y="127" text-anchor="middle">color_*.png</text>
+
+  <path class="arrow" d="M762 100 L798 100"/>
+
+  <!-- unreal -->
+  <rect class="box" x="802" y="60" width="86" height="80" rx="8"/>
+  <text class="t" x="845" y="88" text-anchor="middle">Unreal</text>
+  <text class="sub" x="845" y="107" text-anchor="middle">Landscape</text>
+  <text class="sub" x="845" y="123" text-anchor="middle">+ layers</text>
+
+  <text class="s" x="450" y="34" text-anchor="middle" font-size="13" fill="#0f766e" font-weight="600">real-world terrain → Unreal</text>
+</svg>
